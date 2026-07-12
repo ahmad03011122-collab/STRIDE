@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stride | Engineered Motion</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Modern premium fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header id="global-header">
+    <div class="header-container">
+      <div class="header-logo brand-logo-small">STRIDE</div>
+      <nav class="header-nav" id="mobile-nav">
+        <div class="nav-dropdown">
+          <a href="#formation-section" class="dropdown-trigger">Shop ▾</a>
+          <div class="dropdown-menu shop-dropdown">
+            <a href="#runner-pro" class="product-link" data-progress="0.07" data-target="runner-pro">
+              <img src="images/runner_pro_green.jpg" alt="Runner Pro" class="dropdown-thumb">
+              <span class="dropdown-name">Runner Pro</span>
+            </a>
+            <a href="#court-flex" class="product-link" data-progress="0.19" data-target="court-flex">
+              <img src="images/court_flex_orange.jpg" alt="Court Flex" class="dropdown-thumb">
+              <span class="dropdown-name">Court Flex</span>
+            </a>
+            <a href="#street-glide" class="product-link" data-progress="0.31" data-target="street-glide">
+              <img src="images/street_glide_tan.jpg" alt="Street Glide" class="dropdown-thumb">
+              <span class="dropdown-name">Street Glide</span>
+            </a>
+            <a href="#trail-grip" class="product-link" data-progress="0.43" data-target="trail-grip">
+              <img src="images/trail_grip_orange.jpg" alt="Trail Grip" class="dropdown-thumb">
+              <span class="dropdown-name">Trail Grip</span>
+            </a>
+            <a href="#air-bounce" class="product-link" data-progress="0.55" data-target="air-bounce">
+              <img src="images/air_bounce_blue.jpg" alt="Air Bounce" class="dropdown-thumb">
+              <span class="dropdown-name">Air Bounce</span>
+            </a>
+            <a href="#minimal-one" class="product-link" data-progress="0.67" data-target="minimal-one">
+              <img src="images/minimal_one_white.jpg" alt="Minimal One" class="dropdown-thumb">
+              <span class="dropdown-name">Minimal One</span>
+            </a>
+            <a href="#sprint-edge" class="product-link" data-progress="0.79" data-target="sprint-edge">
+              <img src="images/sprint_edge_red.jpg" alt="Sprint Edge" class="dropdown-thumb">
+              <span class="dropdown-name">Sprint Edge</span>
+            </a>
+            <a href="#retro-bold" class="product-link" data-progress="0.91" data-target="retro-bold">
+              <img src="images/retro_bold_navy.jpg" alt="Retro Bold" class="dropdown-thumb">
+              <span class="dropdown-name">Retro Bold</span>
+            </a>
+          </div>
+        </div>
+        <a href="#about-section">About Us</a>
+        <a href="#innovation-section">Innovation</a>
+        <a href="#contact-section">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="cart-toggle-btn" class="cart-btn" aria-label="Open Cart">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <!-- Premium Preloader Screen -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <h1 class="brand-logo">STRIDE</h1>
+      <div class="loader-track">
+        <div id="loader-bar"></div>
+      </div>
+      <p id="loader-status">Preloading sequence: 0%</p>
+    </div>
+  </div>
+
+  <!-- Main Scroll Container -->
+  <main id="scroll-container">
+    
+    <!-- Section 1: Hero Cheetah Speed -->
+    <section id="hero-section" class="scroll-section">
+      <div class="sticky-wrapper">
+        <!-- Canvas for scroll scrubbing -->
+        <canvas id="cheetah-canvas" class="animation-canvas"></canvas>
+        
+        <!-- Static Fallback for reduced motion (last frame of cheetch 3) -->
+        <img src="cheetah/cheetch 1/cheetch 3/ezgif-frame-090.jpg" 
+             alt="Cheetah running at full speed" 
+             class="fallback-image" 
+             id="cheetah-fallback">
+
+        <!-- Headline Overlay -->
+        <div class="overlay-container">
+          <h2 id="cheetah-headline" class="headline-overlay">Built for the sprint.</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Shoe Formation -->
+    <section id="formation-section" class="scroll-section">
+      <div class="sticky-wrapper">
+        <!-- Canvas for scroll scrubbing -->
+        <canvas id="shoes-canvas" class="animation-canvas"></canvas>
+        
+        <!-- Static Fallback for reduced motion (last frame of shoes 3) -->
+        <img src="shoes/shoes 1/shoes 3/ezgif-frame-154.jpg" 
+             alt="Athletic shoe assembly complete" 
+             class="fallback-image" 
+             id="shoes-fallback">
+
+        <!-- Headline Overlay -->
+        <div class="overlay-container">
+          <h2 id="shoes-headline" class="headline-overlay">Every layer, engineered.</h2>
+        </div>
+
+        <!-- Product Overlay 1: Runner Pro -->
+        <div id="runner-pro" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery">
+              <div class="gallery-viewport">
+                <img src="images/runner_pro_green.jpg" alt="Runner Pro - Neon Green" class="gallery-slide active">
+                <img src="images/runner_pro_blue.png" alt="Runner Pro - Electric Blue" class="gallery-slide">
+                <img src="images/trainer_max.png" alt="Runner Pro - Stealth Black" class="gallery-slide">
+                <img src="images/hoop_elite.png" alt="Runner Pro - Aqua Teal" class="gallery-slide">
+                <img src="images/urban_legacy.png" alt="Runner Pro - Desert Beige" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Running Series</span>
+              <h3 class="showcase-title">Runner Pro</h3>
+              <div class="color-dots">
+                <button class="color-dot active" data-index="0" data-color="Neon Green" style="background: #39ff14;"></button>
+                <button class="color-dot" data-index="1" data-color="Electric Blue" style="background: #0080ff;"></button>
+                <button class="color-dot" data-index="2" data-color="Stealth Black" style="background: #1a1a1a; border: 1px solid #444;"></button>
+                <button class="color-dot" data-index="3" data-color="Aqua Teal" style="background: #00bfa5;"></button>
+                <button class="color-dot" data-index="4" data-color="Desert Beige" style="background: #d4a574;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label">Neon Green</p>
+              <p class="showcase-desc">One elite silhouette, engineered for speed. Breathable mesh, energy-return foam, precision rubber outsole.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$180</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Overlay 2: Court Flex -->
+        <div id="court-flex" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery" id="gallery-2">
+              <div class="gallery-viewport">
+                <img src="images/court_flex_orange.jpg" alt="Court Flex - Inferno Orange" class="gallery-slide active">
+                <img src="images/court_flex_gold.png" alt="Court Flex - Gold Rush" class="gallery-slide">
+                <img src="images/court_flex_navy.png" alt="Court Flex - Navy Storm" class="gallery-slide">
+                <img src="images/court_flex_teal.png" alt="Court Flex - Jade Mist" class="gallery-slide">
+                <img src="images/court_flex_cream.png" alt="Court Flex - Vintage Cream" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Basketball Series</span>
+              <h3 class="showcase-title">Court Flex</h3>
+              <div class="color-dots" id="dots-2">
+                <button class="color-dot active" data-index="0" data-color="Inferno Orange" style="background: #ff5500;"></button>
+                <button class="color-dot" data-index="1" data-color="Gold Rush" style="background: #d4a017;"></button>
+                <button class="color-dot" data-index="2" data-color="Navy Storm" style="background: #1a2744;"></button>
+                <button class="color-dot" data-index="3" data-color="Jade Mist" style="background: #7ec8b8;"></button>
+                <button class="color-dot" data-index="4" data-color="Vintage Cream" style="background: #e8d5b7; border: 1px solid #999;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label-2">Inferno Orange</p>
+              <p class="showcase-desc">Built for every move. High-top ankle support, impact-absorbing midsole, court-grip rubber outsole.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$195</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Overlay 3: Street Glide -->
+        <div id="street-glide" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery" id="gallery-3">
+              <div class="gallery-viewport">
+                <img src="images/street_glide_tan.jpg" alt="Street Glide - Desert Tan" class="gallery-slide active">
+                <img src="images/street_glide_sand.png" alt="Street Glide - Sand White" class="gallery-slide">
+                <img src="images/street_glide_grey.png" alt="Street Glide - Cool Grey" class="gallery-slide">
+                <img src="images/street_glide_olive.png" alt="Street Glide - Olive Green" class="gallery-slide">
+                <img src="images/street_glide_navy.png" alt="Street Glide - Navy Blue" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Lifestyle Edit</span>
+              <h3 class="showcase-title">Street Glide</h3>
+              <div class="color-dots" id="dots-3">
+                <button class="color-dot active" data-index="0" data-color="Desert Tan" style="background: #c29b76;"></button>
+                <button class="color-dot" data-index="1" data-color="Sand White" style="background: #e1d5c9; border: 1px solid #999;"></button>
+                <button class="color-dot" data-index="2" data-color="Cool Grey" style="background: #a0a0a0;"></button>
+                <button class="color-dot" data-index="3" data-color="Olive Green" style="background: #5d6842;"></button>
+                <button class="color-dot" data-index="4" data-color="Navy Blue" style="background: #1c2b48;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label-3">Desert Tan</p>
+              <p class="showcase-desc">Classic court style meets modern street comfort. Premium suede and leather construction.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$160</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn-3">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Overlay 4: Trail Grip -->
+        <div id="trail-grip" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery" id="gallery-4">
+              <div class="gallery-viewport">
+                <img src="images/trail_grip_orange.jpg" alt="Trail Grip - Blaze Orange" class="gallery-slide active">
+                <img src="images/trail_grip_green.png" alt="Trail Grip - Pine Green" class="gallery-slide">
+                <img src="images/trail_grip_grey.png" alt="Trail Grip - Granite Grey" class="gallery-slide">
+                <img src="images/trail_grip_red.png" alt="Trail Grip - Crimson Red" class="gallery-slide">
+                <img src="images/trail_grip_blue.png" alt="Trail Grip - Glacier Blue" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Outdoor Series</span>
+              <h3 class="showcase-title">Trail Grip</h3>
+              <div class="color-dots" id="dots-4">
+                <button class="color-dot active" data-index="0" data-color="Blaze Orange" style="background: #e65c00;"></button>
+                <button class="color-dot" data-index="1" data-color="Pine Green" style="background: #4a5d23;"></button>
+                <button class="color-dot" data-index="2" data-color="Granite Grey" style="background: #5c5c5c;"></button>
+                <button class="color-dot" data-index="3" data-color="Crimson Red" style="background: #8b0000;"></button>
+                <button class="color-dot" data-index="4" data-color="Glacier Blue" style="background: #4682b4;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label-4">Blaze Orange</p>
+              <p class="showcase-desc">Built for every terrain. Rugged multidirectional lugs, waterproof mesh, and reinforced toe cap.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$210</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn-4">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Overlay 5: Air Bounce -->
+        <div id="air-bounce" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery" id="gallery-5">
+              <div class="gallery-viewport">
+                <img src="images/air_bounce_blue.jpg" alt="Air Bounce - Royal Blue" class="gallery-slide active">
+                <img src="images/air_bounce_red.png" alt="Air Bounce - Ruby Red" class="gallery-slide">
+                <img src="images/air_bounce_teal.png" alt="Air Bounce - Aqua Teal" class="gallery-slide">
+                <img src="images/air_bounce_black.png" alt="Air Bounce - Jet Black" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Cushion Tech Series</span>
+              <h3 class="showcase-title">Air Bounce</h3>
+              <div class="color-dots" id="dots-5">
+                <button class="color-dot active" data-index="0" data-color="Royal Blue" style="background: #0047b3;"></button>
+                <button class="color-dot" data-index="1" data-color="Ruby Red" style="background: #b30000;"></button>
+                <button class="color-dot" data-index="2" data-color="Aqua Teal" style="background: #008080;"></button>
+                <button class="color-dot" data-index="3" data-color="Jet Black" style="background: #111111;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label-5">Royal Blue</p>
+              <p class="showcase-desc">Maximum impact protection. Full-length transparent air cushioning system built for ultimate bounce and energy return.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$225</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn-5">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Overlay 6: Minimal One -->
+        <div id="minimal-one" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery" id="gallery-6">
+              <div class="gallery-viewport">
+                <img src="images/minimal_one_white.jpg" alt="Minimal One - Pure White" class="gallery-slide active">
+                <img src="images/minimal_one_black.png" alt="Minimal One - Onyx Black" class="gallery-slide">
+                <img src="images/minimal_one_beige.png" alt="Minimal One - Sand Beige" class="gallery-slide">
+                <img src="images/minimal_one_grey.png" alt="Minimal One - Stone Grey" class="gallery-slide">
+                <img src="images/minimal_one_navy.png" alt="Minimal One - Midnight Navy" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Essentials Collection</span>
+              <h3 class="showcase-title">Minimal One</h3>
+              <div class="color-dots" id="dots-6">
+                <button class="color-dot active" data-index="0" data-color="Pure White" style="background: #f0f0f0; border: 1px solid #ccc;"></button>
+                <button class="color-dot" data-index="1" data-color="Onyx Black" style="background: #1a1a1a;"></button>
+                <button class="color-dot" data-index="2" data-color="Sand Beige" style="background: #e6daca;"></button>
+                <button class="color-dot" data-index="3" data-color="Stone Grey" style="background: #a9a9a9;"></button>
+                <button class="color-dot" data-index="4" data-color="Midnight Navy" style="background: #1d2951;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label-6">Pure White</p>
+              <p class="showcase-desc">Clean, simple, everyday comfort. Lightweight knit upper with a flexible, low-profile sole.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$120</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn-6">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Overlay 7: Sprint Edge -->
+        <div id="sprint-edge" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery" id="gallery-7">
+              <div class="gallery-viewport">
+                <img src="images/sprint_edge_red.jpg" alt="Sprint Edge - Crimson Speed" class="gallery-slide active">
+                <img src="images/sprint_edge_green.png" alt="Sprint Edge - Neon Velocity" class="gallery-slide">
+                <img src="images/sprint_edge_orange.png" alt="Sprint Edge - Solar Flare" class="gallery-slide">
+                <img src="images/sprint_edge_purple.png" alt="Sprint Edge - Ultraviolet" class="gallery-slide">
+                <img src="images/sprint_edge_blue.png" alt="Sprint Edge - Cobalt Bolt" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Race Performance Series</span>
+              <h3 class="showcase-title">Sprint Edge</h3>
+              <div class="color-dots" id="dots-7">
+                <button class="color-dot active" data-index="0" data-color="Crimson Speed" style="background: #cc0000;"></button>
+                <button class="color-dot" data-index="1" data-color="Neon Velocity" style="background: #99ff00;"></button>
+                <button class="color-dot" data-index="2" data-color="Solar Flare" style="background: #ff6600;"></button>
+                <button class="color-dot" data-index="3" data-color="Ultraviolet" style="background: #6600cc;"></button>
+                <button class="color-dot" data-index="4" data-color="Cobalt Bolt" style="background: #0055ff;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label-7">Crimson Speed</p>
+              <p class="showcase-desc">Aerodynamic design engineered for record-breaking speed. Ultra-responsive carbon plate technology.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$260</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn-7">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Overlay 8: Retro Bold -->
+        <div id="retro-bold" class="product-overlay">
+          <div class="product-showcase">
+            <div class="showcase-gallery" id="gallery-8">
+              <div class="gallery-viewport">
+                <img src="images/retro_bold_navy.jpg" alt="Retro Bold - Navy/Mustard" class="gallery-slide active">
+                <img src="images/retro_bold_green.png" alt="Retro Bold - Forest/Tan" class="gallery-slide">
+                <img src="images/retro_bold_burgundy.png" alt="Retro Bold - Burgundy/Blush" class="gallery-slide">
+                <img src="images/retro_bold_black.png" alt="Retro Bold - Monochrome" class="gallery-slide">
+                <img src="images/retro_bold_blue.png" alt="Retro Bold - Slate/Tan" class="gallery-slide">
+              </div>
+
+            </div>
+            <div class="showcase-details">
+              <span class="showcase-badge">Heritage Collection</span>
+              <h3 class="showcase-title">Retro Bold</h3>
+              <div class="color-dots" id="dots-8">
+                <button class="color-dot active" data-index="0" data-color="Navy/Mustard" style="background: #192a56;"></button>
+                <button class="color-dot" data-index="1" data-color="Forest/Tan" style="background: #273c2c;"></button>
+                <button class="color-dot" data-index="2" data-color="Burgundy/Blush" style="background: #6a1b29;"></button>
+                <button class="color-dot" data-index="3" data-color="Monochrome" style="background: #2f3640;"></button>
+                <button class="color-dot" data-index="4" data-color="Slate/Tan" style="background: #4b6584;"></button>
+              </div>
+              <p class="showcase-colorway" id="colorway-label-8">Navy/Mustard</p>
+              <p class="showcase-desc">Chunky silhouettes meet modern comfort. Premium suede overlays and a shock-absorbing EVA midsole.</p>
+              <div class="showcase-footer">
+                <span class="showcase-price">$180</span>
+                <button class="add-to-cart-btn" id="showcase-cart-btn-8">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Ezgif Background Container -->
+    <div id="ezgif-container" style="position: relative;">
+      
+      <!-- Sticky Background Track -->
+      <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;">
+        <div style="position: sticky; top: 0; height: 100vh; width: 100%; overflow: hidden;">
+          <canvas id="ezgif-canvas" class="animation-canvas"></canvas>
+          <img src="ezgif-5ff546923ec018bb-jpg/ezgif-frame-240.jpg" 
+               alt="Animated sequence" 
+               class="fallback-image" 
+               id="ezgif-fallback">
+        </div>
+      </div>
+      
+      <!-- Foreground Content Layer -->
+      <div style="position: relative; z-index: 1;" id="ezgif-content-layer">
+        
+        <!-- Section: About Us (Our Story) -->
+        <section id="about-section" class="new-section scroll-reveal">
+      <!-- 1 & 2. Hero/Intro Block & Full Story -->
+      <div class="about-hero-container">
+        <div class="about-text-content">
+          <span class="section-badge">Our Story</span>
+          <h2 class="about-headline">It started in a garage, not a boardroom.</h2>
+          <p class="about-subtext">We didn't set out to build a brand. We set out to fix a shoe.</p>
+          <div class="story-content">
+            <p>Three friends, one broken treadmill, and a stubborn belief that running shoes had gotten lazy — heavier every year, louder in their branding, quieter in what actually mattered. So we took apart six pairs of shoes we owned, laid the pieces on a table, and asked a simple question: what if we only kept what earned its place?</p>
+            <p>The first prototype fell apart after four miles. The second one lasted longer than we did. By the eighth attempt, something clicked — not just the fit, but the feeling. Like the shoe wasn't sitting on your foot, it was moving with it.</p>
+            <p>We didn't set out to build a brand. We set out to fix a shoe. The brand came later, built the same way the shoes are — one honest decision at a time, no shortcuts, no filler.</p>
+            <p>Every pair we make still gets tested the same way it did in that garage: someone puts it on, runs until it hurts to stop, and tells us the truth about how it felt. If it doesn't pass that test, it doesn't leave the building.</p>
+            <p>That's still the only standard we've ever cared about.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Values/Pillars Block -->
+      <div class="about-pillars scroll-reveal">
+        <div class="pillar-card">
+          <div class="pillar-icon">🛠️</div>
+          <h3 class="pillar-title">Honest Craft</h3>
+          <p class="pillar-desc">No shortcuts, no filler — every shoe earns its place before it ships.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">⏱️</div>
+          <h3 class="pillar-title">Tested, Not Assumed</h3>
+          <p class="pillar-desc">Every pair is worn and run in before it's ever sold.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">👟</div>
+          <h3 class="pillar-title">Built to Move With You</h3>
+          <p class="pillar-desc">Designed around how you actually move, not how a shoe looks standing still.</p>
+        </div>
+      </div>
+
+      <!-- 4. Timeline/Milestones -->
+      <div class="about-timeline scroll-reveal">
+        <div class="timeline-line"></div>
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <div class="timeline-info">
+            <h4>The First Prototype</h4>
+            <p>Fell apart after four miles.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <div class="timeline-info">
+            <h4>The Eighth Attempt</h4>
+            <p>Something finally clicked.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <div class="timeline-info">
+            <h4>The First Real Pair</h4>
+            <p>Ready for the world.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <div class="timeline-info">
+            <h4>Today</h4>
+            <p>Still tested exactly the same way.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Closing CTA -->
+      <div class="about-cta scroll-reveal">
+        <h3>Every pair we make still gets the same test.</h3>
+        <a href="#formation-section" class="primary-btn shop-cta-btn">Shop the Collection</a>
+      </div>
+    </section>
+
+    <!-- Section 3: Innovation / Story -->
+    <section id="innovation-section" class="new-section scroll-reveal">
+      <div class="innovation-container">
+        <div class="innovation-text">
+          <span class="section-badge">Craftsmanship</span>
+          <h2>Every layer, engineered for the long run.</h2>
+          <p>We tore down the traditional athletic shoe and built it back up from the molecular level. Carbon fiber propulsion plates, dynamic responsive foam, and adaptive mesh uppers.</p>
+        </div>
+        <div class="innovation-graphic">
+          <div class="abstract-grid">
+            <div class="grid-line"></div>
+            <div class="grid-line"></div>
+            <div class="grid-line"></div>
+            <div class="grid-line"></div>
+            <div class="glow-orb"></div>
+          </div>
+        </div>
+      </div>
+      <div class="innovation-metrics">
+        <div class="metric-card">
+          <div class="metric-value">190g</div>
+          <div class="metric-label">Featherlight Weight</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">+85%</div>
+          <div class="metric-label">Energy Return</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">100%</div>
+          <div class="metric-label">Carbon Fiber Plate</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">800km</div>
+          <div class="metric-label">Tested Durability</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Community / Lifestyle Strip -->
+    <section id="lifestyle-section" class="new-section scroll-reveal">
+      <div class="lifestyle-header">
+        <span class="section-badge">On The Move</span>
+        <h2>Built for the streets.</h2>
+      </div>
+      <div class="lifestyle-marquee-container">
+        <div class="marquee-track">
+          <div class="marquee-item"><span>DEFY THE LIMITS</span></div>
+          <div class="marquee-item font-syne"><span>STRIDE DYNAMICS</span></div>
+          <div class="marquee-item"><span>ENGINEERED FOR SPEED</span></div>
+          <div class="marquee-item font-syne"><span>NEVER SETTLE</span></div>
+          <div class="marquee-item"><span>RUN IN REBEL</span></div>
+          <!-- Repeat for seamless scroll -->
+          <div class="marquee-item"><span>DEFY THE LIMITS</span></div>
+          <div class="marquee-item font-syne"><span>STRIDE DYNAMICS</span></div>
+          <div class="marquee-item"><span>ENGINEERED FOR SPEED</span></div>
+          <div class="marquee-item font-syne"><span>NEVER SETTLE</span></div>
+          <div class="marquee-item"><span>RUN IN REBEL</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Newsletter / CTA Band -->
+    <section id="newsletter-section" class="new-section scroll-reveal">
+      <div class="newsletter-content">
+        <h2>New drops monthly.</h2>
+        <p>Join the inner circle for exclusive access to limited colorways and early releases.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+          <button type="submit" class="primary-btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section: Contact Us -->
+    <section id="contact-section" class="new-section scroll-reveal">
+      <div class="contact-container">
+        <span class="section-badge">Get In Touch</span>
+        <h2 class="contact-headline">Let's Connect</h2>
+        <p class="contact-subtext">Have a question, want to collaborate, or just want to say hello? Reach out through any of these channels.</p>
+        <div class="contact-cards">
+          <a href="https://www.instagram.com/craxy_aafff" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-card-icon">📸</div>
+            <h3>Instagram</h3>
+            <p>@craxy_aafff</p>
+          </a>
+          <a href="https://wa.me/923244725990" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-card-icon">💬</div>
+            <h3>WhatsApp</h3>
+            <p>+92 324 4725990</p>
+          </a>
+          <a href="tel:03256115510" class="contact-card">
+            <div class="contact-card-icon">📞</div>
+            <h3>Phone Call</h3>
+            <p>0325 6115510</p>
+          </a>
+          <a href="mailto:ahmad03011122@gmail.com" class="contact-card">
+            <div class="contact-card-icon">✉️</div>
+            <h3>Gmail</h3>
+            <p>ahmad03011122@gmail.com</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    </div> <!-- End ezgif-content-layer -->
+    </div> <!-- End ezgif-container -->
+
+    <!-- Footer Animation Container -->
+    <section id="footer-scroll-section" class="scroll-section" style="height: 150vh; background-color: transparent;">
+      
+      <!-- Sticky Background Track -->
+      <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;">
+        <div style="position: sticky; top: 0; height: 100vh; width: 100%; overflow: hidden;">
+          <canvas id="footer-canvas" class="animation-canvas"></canvas>
+          <img src="cheetah/cheetch 1/cheetch 2/ezgif-frame-044.jpg" 
+               alt="Footer Background" 
+               class="fallback-image" 
+               id="footer-fallback">
+        </div>
+      </div>
+      
+      <!-- Foreground Content Layer -->
+      <div style="position: sticky; top: 0; height: 100vh; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; z-index: 1;">
+      
+    <!-- Footer -->
+    <footer id="global-footer" class="new-section scroll-reveal" style="background-color: rgba(11, 11, 11, 0.85); width: 100%; padding: 4rem 1.5rem; flex-shrink: 0;">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo-small">STRIDE</div>
+          <p>Engineered motion for the modern athlete.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#formation-section">All Footwear</a></li>
+            <li><a href="#innovation-section">Technology</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about-section">About Us</a></li>
+            <li><a href="mailto:ahmad03011122@gmail.com">Email Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:03256115510">📞 0325 6115510</a></li>
+            <li><a href="https://wa.me/923244725990" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li>
+            <li><a href="mailto:ahmad03011122@gmail.com">✉️ Gmail</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/craxy_aafff" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+            <a href="https://wa.me/923244725990" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stride Concept.</p>
+        <p class="disclaimer">Unofficial fan concept. Not affiliated with, endorsed by, or representing any real footwear brand. Created for design portfolio/educational purposes only. Not a real store — no real transactions.</p>
+      </div>
+    </footer>
+
+      </div> <!-- End sticky content layer -->
+    </section> <!-- End footer-scroll-section -->
+
+    <!-- Toast notification message container -->
+    <div id="toast-container" class="toast-container"></div>
+
+  </main>
+
+  <!-- Cart Drawer -->
+  <div id="cart-drawer-overlay" class="cart-drawer-overlay"></div>
+  <aside id="cart-drawer" class="cart-drawer">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="cart-close-btn" class="cart-close-btn">&times;</button>
+    </div>
+    <div id="cart-items-container" class="cart-items-container">
+      <p class="empty-cart-msg">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cart-total-price">$0</span>
+      </div>
+      <button id="checkout-btn" class="primary-btn checkout-btn" disabled>Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout & Payment Modal -->
+  <div id="checkout-modal" class="modal-overlay">
+    <div class="modal-content checkout-modal-content">
+      <button type="button" id="close-modal-btn" class="modal-close-x">&times;</button>
+      
+      <h2 class="checkout-modal-title">Complete Your Order</h2>
+
+      <!-- Order Summary -->
+      <div class="checkout-order-summary">
+        <h3>Order Summary</h3>
+        <div id="checkout-items-list" class="checkout-items-list"></div>
+        <div class="checkout-total-row">
+          <span>Total</span>
+          <span id="checkout-total-amount" class="checkout-total-amount">$0</span>
+        </div>
+      </div>
+
+      <!-- Payment Info -->
+      <div class="checkout-payment-info">
+        <h3>💳 Payment via SadaPay</h3>
+        <p class="payment-instruction">Send the total amount to the account below and attach a screenshot of payment in the WhatsApp message.</p>
+        <div class="sadapay-box">
+          <span class="sadapay-label">SadaPay Account</span>
+          <span class="sadapay-number" id="sadapay-number">03256115510</span>
+          <button type="button" class="copy-btn" id="copy-sadapay-btn" title="Copy">📋</button>
+        </div>
+      </div>
+
+      <!-- Customer Details Form -->
+      <form id="checkout-form">
+        <h3>📦 Delivery Details</h3>
+        <input type="text" id="checkout-name" placeholder="Full Name" required>
+        <input type="tel" id="checkout-phone" placeholder="Phone Number" required>
+        <textarea id="checkout-address" placeholder="Full Delivery Address" rows="3" required></textarea>
+        
+        <div class="modal-actions">
+          <button type="button" id="cancel-checkout-btn" class="secondary-btn">Cancel</button>
+          <button type="submit" class="primary-btn whatsapp-btn">💬 Confirm & Send to WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
